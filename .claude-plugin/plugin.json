@@ -1,0 +1,13 @@
+{
+  "name": "mented",
+  "version": "1.0.1",
+  "description": "Check if a website is ready for AI agents and AI search (ChatGPT, Claude, Perplexity, Gemini): a score out of 100 and every fix to make, most important first. Adds the ai-search-readiness skill and the Mented MCP server (one read-only tool, check_site; no account or API key).",
+  "author": { "name": "Mented", "email": "hello@trymented.com", "url": "https://trymented.com" },
+  "homepage": "https://trymented.com",
+  "repository": "https://github.com/skillseedorg/mented-mcp",
+  "license": "MIT",
+  "keywords": ["seo", "ai search", "geo", "aeo", "robots.txt", "llms.txt", "sitemap", "schema.org", "website audit", "ai crawlers"],
+  "mcpServers": {
+    "mented": { "type": "http", "url": "https://app.trymented.com/mcp" }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "mented",
+  "owner": {
+    "name": "Mented",
+    "email": "hello@trymented.com"
+  },
+  "metadata": {
+    "description": "Mented: check if a website is ready for AI agents and AI search, and fix it."
+  },
+  "plugins": [
+    {
+      "name": "mented",
+      "source": "./",
+      "description": "Check if a website is ready for AI agents and AI search: a score out of 100 and every fix to make. The ai-search-readiness skill plus the Mented MCP server (check_site).",
+      "version": "1.0.1",
+      "homepage": "https://trymented.com",
+      "category": "marketing"
+    }
+  ]
+}

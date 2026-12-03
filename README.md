@@ -9,7 +9,21 @@ A remote [MCP](https://modelcontextprotocol.io) server with one tool, **`check_s
 - Docs: [trymented.com/docs/apps/mcp](https://trymented.com/docs/apps/mcp)
 - Official MCP Registry: `com.trymented/agent-ready`
 
-This repository holds the server's listing files (`server.json`, client configs). The server itself runs at the address above; there is nothing to install or build.
+This repository holds the server's listing files (`server.json`, client configs) and an agent skill. The server itself runs at the address above; there is nothing to install or build.
+
+## Agent skill: `ai-search-readiness`
+
+[`skills/ai-search-readiness/SKILL.md`](skills/ai-search-readiness/SKILL.md) is an [Agent Skill](https://agentskills.io) for Claude Code, Codex, Cursor and other agents. When someone asks why AI assistants don't show their site, or about AI SEO, robots.txt for AI crawlers or llms.txt, it runs the Mented check, explains the most important fixes, and can make them in the site's code. It works without the MCP server connected: it calls the same endpoint over HTTP.
+
+```sh
+npx skills add skillseedorg/mented-mcp
+```
+
+**Claude Code plugin** (the skill plus the MCP server):
+
+```
+/plugin install mented --marketplace skillseedorg/mented-mcp
+```
 
 ## Add it to your assistant
 
