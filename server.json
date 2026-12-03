@@ -3,12 +3,25 @@
   "name": "com.trymented/agent-ready",
   "title": "Mented: AI agent readiness check",
   "description": "Check if a website is ready for AI agents and AI search: a score out of 100 and every fix to make.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://trymented.com/docs/apps/mcp",
+  "repository": {
+    "url": "https://github.com/skillseedorg/mented-mcp",
+    "source": "github"
+  },
   "icons": [
-    { "src": "https://trymented.com/favicon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+    {
+      "src": "https://trymented.com/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
   ],
   "remotes": [
-    { "type": "streamable-http", "url": "https://app.trymented.com/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://app.trymented.com/mcp"
+    }
   ]
 }
