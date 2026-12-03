@@ -1,0 +1,16 @@
+{
+  "name": "mented",
+  "displayName": "Mented",
+  "version": "1.0.1",
+  "description": "Check if a website is ready for AI agents and AI search: a score out of 100 and every fix to make, most important first. One read-only tool, check_site; no account or API key.",
+  "author": {
+    "name": "Mented",
+    "email": "hello@trymented.com"
+  },
+  "homepage": "https://trymented.com",
+  "repository": "https://github.com/skillseedorg/mented-mcp",
+  "license": "MIT",
+  "keywords": ["mented", "seo", "ai search", "robots.txt", "llms.txt", "sitemap", "website audit", "ai crawlers"],
+  "logo": "logo.png",
+  "mcpServers": "mcp.json"
+}
