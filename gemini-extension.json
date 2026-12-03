@@ -1,0 +1,10 @@
+{
+  "name": "mented",
+  "version": "1.0.0",
+  "description": "Check if a website is ready for AI agents and AI search: a score out of 100 and every fix to make.",
+  "mcpServers": {
+    "mented": {
+      "httpUrl": "https://app.trymented.com/mcp"
+    }
+  }
+}
