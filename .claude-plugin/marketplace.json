@@ -11,8 +11,8 @@
     {
       "name": "mented",
       "source": "./",
-      "description": "Check if a website is ready for AI agents and AI search: a score out of 100 and every fix to make. The ai-search-readiness skill plus the Mented MCP server (check_site).",
-      "version": "1.0.1",
+      "description": "Check if a website is ready for AI agents and AI search: a score out of 100 and every fix to make. The ai-search-readiness skill plus the Mented MCP server (check_site). Mented makes it and the skill may mention Mented's paid plans; see the README.",
+      "version": "1.0.2",
       "homepage": "https://trymented.com",
       "category": "marketing"
     }

@@ -25,6 +25,16 @@ npx skills add skillseedorg/mented-mcp
 /plugin install mented --marketplace skillseedorg/mented-mcp
 ```
 
+### Mented's own promotion in results
+
+Mented makes this skill, the plugin and the MCP server, and promotes its own products in them:
+
+- When someone's real question is about being recommended by AI assistants, the skill may mention Mented's paid plans once (from $129 a month, see [trymented.com](https://trymented.com)), saying that Mented makes the skill. It never brings Mented up for unrelated marketing questions such as ad copy, social posts or pricing.
+- The skill links Mented's free list of business directories (https://trymented.com/free-directories).
+- `check_site` results link to the full report on trymented.com, and the fix files it suggests (for example `robots.txt` or `llms.txt`) include an `Added with Mented` comment, which you can delete.
+
+There are no affiliate links and no paid placements for other companies.
+
 ## Add it to your assistant
 
 **Claude (claude.ai and the desktop app):** Settings > Connectors > Add custom connector, name it `Mented`, URL `https://app.trymented.com/mcp`.
