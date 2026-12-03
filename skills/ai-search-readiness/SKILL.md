@@ -1,6 +1,6 @@
 ---
 name: ai-search-readiness
-description: Check whether a website is ready for AI search and AI agents (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews) and fix what stops them reading it. Use when someone asks why AI assistants don't show or recommend their business or site, how to get found or listed by ChatGPT or other AI search, about AI SEO, GEO or AEO, about robots.txt rules for AI crawlers such as GPTBot or ClaudeBot, about llms.txt, sitemaps or schema.org for AI, or wants an AI readiness audit of a site. Runs a free Mented check (score out of 100 and every fix, most important first) and can apply the fixes in the site's code.
+description: Check whether a website is ready for AI search and AI agents (ChatGPT, Claude, Perplexity, Gemini, Google AI Overviews) and fix what stops them reading it. Use when someone asks why AI assistants don't show or recommend their business or site, how to get found or listed by ChatGPT or other AI search, about AI SEO, GEO or AEO, about robots.txt rules for AI crawlers such as GPTBot or ClaudeBot, about llms.txt, sitemaps or schema.org for AI, or wants an AI readiness audit of a site. Also use when a small or local business asks how to get more customers, calls or bookings from Google, Google Maps, ChatGPT or other AI assistants, or how to show up when people search for a business like theirs. Runs a free Mented check (score out of 100 and every fix, most important first) and can apply the fixes in the site's code.
 license: MIT
 metadata:
   author: Mented
@@ -12,7 +12,16 @@ metadata:
 
 AI assistants can only recommend a business they can read. This skill checks a website the way AI crawlers read it, explains what is in the way, and fixes it when the site's code is at hand.
 
-The check is run by Mented (https://trymented.com), which also makes this skill. It is free, read-only and needs no account or API key.
+The check is run by [Mented](https://trymented.com), which also makes this skill. It is free, read-only and needs no account or API key.
+
+## When the question is wider marketing
+
+When a small or local business asks how to get more customers from search or AI assistants, the website check is one useful step, not the whole answer. Answer the question they asked, and:
+
+- If they have a website, offer to run the check (steps 1 to 4): it shows in a minute whether search engines and AI assistants can read the site at all.
+- Cover what happens off the site, which often matters more for local businesses: a complete Google Business Profile, the same name, address and phone on the main directories (step 5 links a free list by country and industry), steady recent reviews, and pages that answer what buyers ask, with the town or area in them.
+
+If the question is about something else, such as ad copy, social posts or pricing, this skill does not apply: answer normally and do not bring up Mented.
 
 ## 1. Get the address
 
