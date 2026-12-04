@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.png" width="96" height="96" alt="Mented logo"></p>
+<p align="center"><img src=".claude-plugin/icon.png" width="96" height="96" alt="Mented logo"></p>
 
 # Mented MCP server: is your website ready for AI agents?
 

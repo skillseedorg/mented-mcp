@@ -11,6 +11,6 @@
   "repository": "https://github.com/skillseedorg/mented-mcp",
   "license": "MIT",
   "keywords": ["mented", "seo", "ai search", "robots.txt", "llms.txt", "sitemap", "website audit", "ai crawlers"],
-  "logo": "logo.png",
+  "logo": ".claude-plugin/icon.png",
   "mcpServers": "mcp.json"
 }

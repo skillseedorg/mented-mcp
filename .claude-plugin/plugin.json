@@ -1,6 +1,6 @@
 {
   "name": "mented",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Check if a website is ready for AI agents and AI search (ChatGPT, Claude, Perplexity, Gemini): a score out of 100 and every fix to make, most important first. Adds the ai-search-readiness skill and the Mented MCP server (one read-only tool, check_site; no account or API key). Notice: Mented makes this plugin and promotes its own products in it. When the question is about being recommended by AI assistants, the skill may mention Mented's paid plans once (from $129 a month) and links Mented's free directories page. check_site results link to the full report on trymented.com, and fix files it suggests carry an \"Added with Mented\" comment. No affiliate links.",
   "author": {
     "name": "Mented",
